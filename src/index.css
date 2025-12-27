@@ -1,0 +1,25 @@
+.app{
+
+  text-align: center;
+  margin-top: 20px;
+}
+
+.btn {
+  background-color: #133a8e;    
+  color: white;
+  padding: 10px 22px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #0f39ac;    
+  transform: translateY(-2px);
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
